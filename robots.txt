@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nathanielrohitha.github.io/portfolio/sitemap.xml
